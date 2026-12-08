@@ -1,0 +1,14 @@
+{
+  "name": "http-server-practice",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "advanced": "node advanced-server.js"
+  },
+  "dependencies": {}
+}
