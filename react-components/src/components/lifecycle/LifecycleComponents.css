@@ -1,0 +1,18 @@
+.lifecycle-card {
+  background: white;
+  border: 1px solid #e1e8ed;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.fetched-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.fetched-list li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #ecf0f1;
+}

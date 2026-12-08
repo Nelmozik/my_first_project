@@ -1,0 +1,29 @@
+.hooks-card {
+  background: white;
+  border: 1px solid #e1e8ed;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.theme-wrapper {
+  padding: 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.theme-wrapper.theme-light {
+  background: #ffffff;
+  color: #2c3e50;
+}
+
+.theme-wrapper.theme-dark {
+  background: #2c3e50;
+  color: #ecf0f1;
+}
+
+.theme-wrapper.theme-dark .hooks-card {
+  background: #34495e;
+  border-color: #46627f;
+  color: #ecf0f1;
+}

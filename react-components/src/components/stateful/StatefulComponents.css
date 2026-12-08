@@ -1,0 +1,75 @@
+.stateful-card {
+  background: white;
+  border: 1px solid #e1e8ed;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.field-error {
+  color: #e74c3c;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.color-preview {
+  width: 180px;
+  height: 50px;
+  margin: 0.5rem auto;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.color-swatches {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.color-swatch {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid transparent;
+}
+
+.color-swatch.active {
+  border-color: #2c3e50;
+  transform: scale(1.1);
+}
+
+.todo-list, .search-results {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.75rem;
+  text-align: left;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  color: #7f8c8d;
+}
+
+.todo-delete {
+  background: #e74c3c;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.85rem;
+}
+
+.todo-delete:hover {
+  background: #c0392b;
+}

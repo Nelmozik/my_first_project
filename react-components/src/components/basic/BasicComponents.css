@@ -1,0 +1,89 @@
+.welcome-message {
+  padding: 0.75rem;
+  background: #eaf4fc;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.user-card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-align: left;
+}
+
+.user-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-top: 0.25rem;
+}
+
+.status-badge.online {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-badge.offline {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.custom-btn.btn-primary {
+  background: #3498db;
+}
+
+.custom-btn.btn-secondary {
+  background: #7f8c8d;
+}
+
+.custom-btn.btn-small {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+.custom-btn.btn-large {
+  padding: 1rem 2rem;
+  font-size: 1.15rem;
+}
+
+.info-card {
+  background: white;
+  border: 1px solid #dfe6e9;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 0.75rem 0;
+}
+
+.info-card-title {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.toggle-content {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background: #fff3cd;
+  border-radius: 6px;
+}
+
+.conditional-message {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+  border-left: 4px solid #3498db;
+}
+
+.conditional-message.warning {
+  border-left-color: #f39c12;
+  background: #fff3cd;
+}
