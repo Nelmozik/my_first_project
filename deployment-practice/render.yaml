@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: nelmozik-pr25-api
+    runtime: node
+    plan: free
+    rootDir: deployment-practice/backend
+    buildCommand: npm ci
+    startCommand: npm run migrate && npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FRONTEND_ORIGINS
+        sync: false
+      - key: DATABASE_URL
+        fromDatabase:
+          name: nelmozik-pr25-db
+          property: connectionString
+
+databases:
+  - name: nelmozik-pr25-db
+    plan: free
+    ipAllowList: []
