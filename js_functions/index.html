@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Практическая работа №10 — JavaScript — работа с функциями</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="functions.js"></script>
+    <script defer src="tests.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Практическая работа №10</h1>
+        <p>JavaScript — работа с функциями</p>
+    </header>
+    <main>
+        <section>
+            <h2>Дебаунсинг ввода</h2>
+            <label for="demo-input">Печатайте здесь</label>
+            <input id="demo-input" autocomplete="off">
+            <p id="demo-result" role="status">Введите текст. Результат появится через 400 мс после паузы.</p>
+        </section>
+        <section>
+            <h2>Проверка работы</h2>
+            <button type="button" id="run-tests">Запустить тесты</button>
+            <p id="test-summary" role="status"></p>
+            <ol id="testResults"></ol>
+        </section>
+    </main>
+</body>
+</html>
