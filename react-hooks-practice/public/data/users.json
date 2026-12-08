@@ -1,0 +1,5 @@
+[
+    { "id": 1, "name": "Вера Смирнова", "email": "vera@example.com", "city": "Екатеринбург" },
+    { "id": 2, "name": "Денис Котов", "email": "denis@example.com", "city": "Пермь" },
+    { "id": 3, "name": "Алина Власова", "email": "alina@example.com", "city": "Тюмень" }
+]
