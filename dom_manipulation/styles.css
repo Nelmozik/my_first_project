@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 62rem; padding: 1.25rem; font: 1rem/1.5 system-ui, sans-serif; background: #f4f6fa; color: #202b3a; }
+header { background: #23456d; color: white; padding: 1.25rem; border-radius: .65rem; }
+h1, h2, h3, p { margin: 0 0 .65rem; }
+header p { margin: 0; }
+section { margin-top: 1rem; padding: 1.25rem; border: 1px solid #d5deea; border-radius: .65rem; background: white; }
+button, input { font: inherit; }
+button { padding: .35rem .7rem; border: 1px solid #23456d; border-radius: .3rem; background: #23456d; color: white; cursor: pointer; }
+button:hover { background: #376091; }
+button:disabled { opacity: .65; cursor: wait; }
+input { padding: .35rem; max-width: 100%; border: 1px solid #8494a7; border-radius: .3rem; }
+#testSummary, #test-summary { margin-top: .75rem; }
+#testResults { padding-inline-start: 1.75rem; margin-bottom: 0; }
+#testResults li { padding: .18rem .3rem; }
+.pass { color: #206237; }
+.fail { color: #a02229; }
+.card, #style-target, #parent-element { padding: .8rem 1rem; background: #e8eff7; border-radius: .4rem; margin-bottom: .65rem; }
+.child { padding: .25rem .4rem; }
+.special { font-weight: bold; color: #23456d; }
+#style-target.active-style { background: #cfe7d6; color: #163d27; }
+.list-item { display: flex; justify-content: space-between; align-items: center; gap: .75rem; padding: .35rem; border-bottom: 1px solid #d5deea; overflow-wrap: anywhere; }
+#dynamic-list { padding: 0; }
+#user-form { display: grid; gap: .4rem; max-width: 24rem; }
+#form-output > * { margin-top: .75rem; padding: .5rem 1rem; border-radius: .3rem; }
+.error-message { background: #fae5e5; color: #8f2323; }
+.success-message { background: #e3f3e7; color: #205837; }

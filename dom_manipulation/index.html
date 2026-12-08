@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Практическая работа №11 — JavaScript — манипуляции DOM-деревом</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="dom-tasks.js"></script>
+    <script defer src="dom-tests.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Практическая работа №11</h1>
+        <p>JavaScript — манипуляции DOM-деревом</p>
+    </header>
+    <main>
+        <section>
+            <h2>Создание элементов</h2>
+            <div id="target1"></div>
+        </section>
+        <section>
+            <h2>Навигация по DOM</h2>
+            <div id="parent-element">
+                <div class="child">Первый дочерний элемент</div>
+                <div class="child special">Особый элемент</div>
+                <div class="child">Третий дочерний элемент</div>
+            </div>
+            <p id="tree-info"></p>
+        </section>
+        <section>
+            <h2>Классы и стили</h2>
+            <div id="style-target">Элемент для смены стиля и анимации</div>
+            <button type="button" id="toggle-style" aria-pressed="false">Переключить стиль</button>
+            <button type="button" id="header-color">Сменить цвет шапки</button>
+            <button type="button" id="animate">Запустить анимацию</button>
+        </section>
+        <section>
+            <h2>События</h2>
+            <button type="button" id="click-btn">Нажать</button>
+            <p>Кликов: <output id="click-counter">0</output></p>
+            <label for="text-input">Введите текст</label>
+            <input id="text-input">
+            <p>Текст: <output id="input-display" for="text-input"></output></p>
+            <p id="keyboard-display">Нажмите любую клавишу.</p>
+        </section>
+        <section>
+            <h2>Динамический список</h2>
+            <form id="item-form">
+                <label for="item-input">Новый пункт</label>
+                <input id="item-input">
+                <button id="add-item">Добавить</button>
+                <button type="button" id="clear-list">Очистить список</button>
+            </form>
+            <ul id="dynamic-list"></ul>
+        </section>
+        <section>
+            <h2>Форма пользователя</h2>
+            <form id="user-form" novalidate>
+                <label for="user-name">Имя</label>
+                <input id="user-name" name="name" required minlength="2">
+                <label for="user-email">Email</label>
+                <input id="user-email" name="email" type="email" required>
+                <label for="user-age">Возраст</label>
+                <input id="user-age" name="age" type="number" min="1" max="120" required>
+                <button>Отправить</button>
+            </form>
+            <div id="form-output" aria-live="polite"></div>
+        </section>
+        <section>
+            <h2>Проверка работы</h2>
+            <button type="button" id="run-tests">Запустить тесты</button>
+            <p id="test-summary" role="status"></p>
+            <ol id="testResults"></ol>
+        </section>
+    </main>
+</body>
+</html>
