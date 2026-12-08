@@ -1,0 +1,15 @@
+{
+  "name": "rest-api-practice",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env app.js"
+  },
+  "dependencies": {
+    "express": "5.1.0"
+  }
+}
