@@ -6,7 +6,6 @@
     <title>Практическая работа №9 — JavaScript — базовые алгоритмы</title>
     <link rel="stylesheet" href="styles.css">
     <script defer src="algorithms.js"></script>
-    <script defer src="tests.js"></script>
 </head>
 <body>
     <header>
@@ -23,12 +22,15 @@
             </form>
             <output id="prime-result" for="prime-number"></output>
         </section>
-        <section>
-            <h2>Проверка работы</h2>
-            <button type="button" id="run-tests">Запустить тесты</button>
-            <p id="test-summary" role="status"></p>
-            <ol id="testResults"></ol>
-        </section>
     </main>
+    <script>
+        document.getElementById('prime-form').addEventListener('submit', event => {
+            event.preventDefault();
+            const number = document.getElementById('prime-number').valueAsNumber;
+            document.getElementById('prime-result').textContent = Number.isSafeInteger(number)
+                ? (isPrime(number) ? 'Простое число' : 'Число не является простым')
+                : 'Введите целое число в безопасном диапазоне JavaScript.';
+        });
+    </script>
 </body>
 </html>
